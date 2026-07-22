@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio for a final-year computer engineering student focused on DevOps and cloud engineering."
+    />
+    <title>Thisanda Prasanjana | DevOps & Cloud Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="grid-overlay"></div>
+    <div class="watermark-layer" aria-hidden="true">
+      <span>CLOUD</span>
+      <span>DEPLOY</span>
+      <span>AUTOMATE</span>
+      <span>OBSERVE</span>
+
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">YC</span>
+        <span class="brand-text">
+          <strong>Thisanda Prasanjana</strong>
+          <small>DevOps · Cloud · Automation</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section" data-watermark="INTRO">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Final-year undergraduate computer engineer in University of Jaffna</p>
+          <h1 class="hero-title">
+            <span class="hero-title-line hero-title-line-top">Hello, I am</span>
+            <span class="hero-title-line hero-title-line-bottom">Thisanda Prasanjana</span>
+          </h1>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img class="portrait-image" src="profile.jpeg" alt="Portrait of Thisanda Prasanjana" />
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section about-grid" id="about" data-watermark="ABOUT">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>A practical builder who likes systems that are clear, automated, and dependable.</h2>
+        </div>
+        <div class="content-card reveal">
+          <p>
+            I am a final-year computer engineering student stepping into the world of DevOps and Cloud Engineering with a strong drive to build, automate, and learn. While I'm at the beginning of my professional journey, I've been hands-on with the fundamentals — exploring tools through self-study and personal projects
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="skills" data-watermark="SKILLS">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Cloud</h3>
+            <p>AWS, Azure, GCP, IAM, networking basics, storage, and compute.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>DevOps</h3>
+            <p>CI/CD pipelines, release automation, Git workflows, and environment promotion.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Containers</h3>
+            <p>Docker, Kubernetes fundamentals, image building, deployment, and scaling concepts.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Infrastructure as Code</h3>
+            <p>Terraform, configuration management, repeatable environments, and change control.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Observability</h3>
+            <p>Logging, metrics, alerting, dashboards, and incident awareness.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Programming</h3>
+            <p>Python, Bash, Linux, Git, and automation-friendly scripting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" data-watermark="PROJECTS">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Project highlights you can tailor to your actual work.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>CI/CD</span>
+              <span>GitHub Actions</span>
+            </div>
+            <h3>Automated deployment pipeline</h3>
+            <p>
+              A pipeline that builds, tests, and deploys an application through staged environments with rollback-ready
+              release steps.
+            </p>
+            <ul>
+              <li>Build and test automation</li>
+              <li>Environment-specific deployments</li>
+              <li>Release gating and visibility</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>Cloud</span>
+              <span>Terraform</span>
+            </div>
+            <h3>Infrastructure provisioning workflow</h3>
+            <p>
+              Repeatable cloud infrastructure created through code so environments can be recreated, reviewed, and
+              tracked.
+            </p>
+            <ul>
+              <li>Infrastructure as code</li>
+              <li>Reusable modules</li>
+              <li>Clear environment separation</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>Containers</span>
+              <span>Kubernetes</span>
+            </div>
+            <h3>Containerized service platform</h3>
+            <p>
+              A container-based application deployment with health checks, scaling concepts, and operational visibility.
+            </p>
+            <ul>
+              <li>Dockerized services</li>
+              <li>Orchestration basics</li>
+              <li>Monitoring-friendly design</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="education" data-watermark="EDUCATION">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2>A simple academic timeline.</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article>
+            <span class="timeline-year">2026</span>
+            <h3>Final year</h3>
+            <p>Computer engineering undergraduate focused on cloud, DevOps, and systems engineering.</p>
+          </article>
+          <article>
+            <span class="timeline-year">2025</span>
+            <h3>Portfolio and lab projects</h3>
+            <p>Built hands-on practice in Linux, scripting, automation, and cloud fundamentals.</p>
+          </article>
+          <article>
+            <span class="timeline-year">Now</span>
+            <h3>Career preparation</h3>
+            <p>Preparing applications for DevOps, cloud support, site reliability, and platform-focused roles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="certifications" data-watermark="CERTIFICATIONS">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certifications</p>
+          <h2>Courses and certificates that support your cloud path.</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <span class="cert-badge">Cloud</span>
+            <h3>AWS Cloud Practitioner</h3>
+            <p>Foundational knowledge of AWS services, billing, security, and cloud concepts.</p>
+            <span class="cert-meta">Add your issuer and year</span>
+            <a class="cert-link" href="https://example.com" target="_blank" rel="noreferrer">Credentials</a>
+          </article>
+
+          <article class="cert-card reveal">
+            <span class="cert-badge">DevOps</span>
+            <h3>Docker and Kubernetes</h3>
+            <p>Container basics, orchestration concepts, and deployment workflow understanding.</p>
+            <span class="cert-meta">Add your issuer and year</span>
+            <a class="cert-link" href="https://example.com" target="_blank" rel="noreferrer">Credentials</a>
+          </article>
+
+          <article class="cert-card reveal">
+            <span class="cert-badge">Automation</span>
+            <h3>Terraform or IaC Training</h3>
+            <p>Infrastructure as code, modular configuration, and repeatable environment provisioning.</p>
+            <a class="cert-link" href="https://example.com" target="_blank" rel="noreferrer">Credentials</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" data-watermark="CONTACT">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Keep it easy to reach you.</h2>
+        </div>
+        <div class="contact-card reveal">
+          <p>
+            Add your email, GitHub, LinkedIn, and resume link here. This layout is already set up for a recruiter or
+            hiring manager to scan quickly.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:your.email@example.com">your.email@example.com</a>
+            <a href="https://github.com/your-username" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Your Name. Built for DevOps and cloud engineering roles.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
