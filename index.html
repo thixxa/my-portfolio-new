@@ -30,10 +30,10 @@
 
     <header class="topbar">
       <a class="brand" href="#home">
-        <span class="brand-mark">YC</span>
+        <span class="brand-mark">TP</span>
         <span class="brand-text">
           <strong>Thisanda Prasanjana</strong>
-          <small>DevOps · Cloud · Automation</small>
+          <small>DevOps · Cloud · SRE</small>
         </span>
       </a>
 
@@ -55,7 +55,7 @@
     <main id="home">
       <section class="hero section" data-watermark="INTRO">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Final-year undergraduate computer engineer in University of Jaffna</p>
+          <p class="eyebrow">Final-year computer engineer in University of Jaffna</p>
           <h1 class="hero-title">
             <span class="hero-title-line hero-title-line-top">Hello, I am</span>
             <span class="hero-title-line hero-title-line-bottom">Thisanda Prasanjana</span>
@@ -74,11 +74,8 @@
       <section class="section about-grid" id="about" data-watermark="ABOUT">
         <div class="section-heading reveal">
           <p class="eyebrow">About</p>
-          <h2>A practical builder who likes systems that are clear, automated, and dependable.</h2>
-        </div>
-        <div class="content-card reveal">
-          <p>
-            I am a final-year computer engineering student stepping into the world of DevOps and Cloud Engineering with a strong drive to build, automate, and learn. While I'm at the beginning of my professional journey, I've been hands-on with the fundamentals — exploring tools through self-study and personal projects
+          <p class="about-body">
+            I am a final-year computer engineering student stepping into the world of DevOps, Cloud Engineering & Site Reliability Engineering (SRE) with a strong drive to build, automate, and learn. While I'm at the beginning of my professional journey, I've been hands-on with the fundamentals — exploring tools through self-study and personal projects
           </p>
         </div>
       </section>
@@ -89,28 +86,54 @@
         </div>
         <div class="skills-grid">
           <article class="skill-card reveal">
-            <h3>Cloud</h3>
-            <p>AWS, Azure, GCP, IAM, networking basics, storage, and compute.</p>
+            <h3>Cloud Platforms</h3>
+            <ul class="skill-list">
+              <li>AWS</li>
+              <li>Azure</li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>DevOps</h3>
-            <p>CI/CD pipelines, release automation, Git workflows, and environment promotion.</p>
+            <h3>Infrastructure as Code (IaC)</h3>
+            <ul class="skill-list">
+              <li>Terraform</li>
+              <li>Ansible</li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Containers</h3>
-            <p>Docker, Kubernetes fundamentals, image building, deployment, and scaling concepts.</p>
+            <h3>Containerization & Orchestration</h3>
+            <ul class="skill-list">
+              <li>Kubernetes</li>
+              <li>Docker</li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Infrastructure as Code</h3>
-            <p>Terraform, configuration management, repeatable environments, and change control.</p>
+            <h3>CI/CD Automation</h3>
+            <ul class="skill-list">
+              <li>Jenkins</li>
+              <li>GitHub Actions</li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Observability</h3>
-            <p>Logging, metrics, alerting, dashboards, and incident awareness.</p>
+            <h3>Version Control</h3>
+            <ul class="skill-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>GitLab</li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Programming</h3>
-            <p>Python, Bash, Linux, Git, and automation-friendly scripting.</p>
+            <h3>Programming & Scripting</h3>
+            <ul class="skill-list">
+              <li>Java</li>
+              <li>Python</li>
+              <li>Bash</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Server Administration</h3>
+            <ul class="skill-list">
+              <li>Linux</li>
+            </ul>
           </article>
         </div>
       </section>
@@ -118,58 +141,54 @@
       <section class="section" id="projects" data-watermark="PROJECTS">
         <div class="section-heading reveal">
           <p class="eyebrow">Projects</p>
-          <h2>Project highlights you can tailor to your actual work.</h2>
         </div>
 
         <div class="project-grid">
           <article class="project-card reveal">
             <div class="project-meta">
-              <span>CI/CD</span>
+              <span>AWS</span>
               <span>GitHub Actions</span>
+              <span>Docker</span>
+              <span>Python</span>
             </div>
-            <h3>Automated deployment pipeline</h3>
+            <h3>Django Deployment on AWS ECS Fargat</h3>
             <p>
-              A pipeline that builds, tests, and deploys an application through staged environments with rollback-ready
-              release steps.
+              Serverless Container Orchestration & CI/CD Pipeline
             </p>
             <ul>
-              <li>Build and test automation</li>
-              <li>Environment-specific deployments</li>
-              <li>Release gating and visibility</li>
+              <li>Deployed a Django app on AWS ECS Fargate fully serverless, no EC2 to manage.</li>
+              <li>Built a secure, multi-stage, non-root Docker image.</li>
+              <li>Designed a two-tier security model: public ALB, private ECS tasks.</li>
+              <li>Automated builds and deployments end-to-end with GitHub Actions.</li>
+              <li>Diagnosed and fixed a real ALB health-check networking bug.</li>
             </ul>
+            <a class="project-repo" href="https://github.com/thixxa/Production-Ready-Django-Deployment-on-AWS.git" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub
+            </a>
           </article>
 
           <article class="project-card reveal">
             <div class="project-meta">
-              <span>Cloud</span>
-              <span>Terraform</span>
+              <span>Jenkins</span>
+              <span>Docker</span>
+              <span>MERN Stack</span>
             </div>
-            <h3>Infrastructure provisioning workflow</h3>
+            <h3>CI Pipeline for MERN Application</h3>
             <p>
-              Repeatable cloud infrastructure created through code so environments can be recreated, reviewed, and
-              tracked.
+              Continuous Integration & Containerization
             </p>
             <ul>
-              <li>Infrastructure as code</li>
-              <li>Reusable modules</li>
-              <li>Clear environment separation</li>
+              <li>Built a Jenkins CI pipeline to automate Docker image builds for a MERN stack application.</li>
+              <li>Configured secure authentication with Docker Hub using Jenkins Credentials for automated image publishing.</li>
+              <li>Automated source code retrieval from GitHub, Docker image creation, and image push to Docker Hub.</li>
+              <li> Containerized React frontend and Node.js/Express backend using production-ready Docker images.</li>
+              <li>Designed a CI workflow following DevOps best practices with deployment separated for future CD implementation.</li>
             </ul>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span>Containers</span>
-              <span>Kubernetes</span>
-            </div>
-            <h3>Containerized service platform</h3>
-            <p>
-              A container-based application deployment with health checks, scaling concepts, and operational visibility.
-            </p>
-            <ul>
-              <li>Dockerized services</li>
-              <li>Orchestration basics</li>
-              <li>Monitoring-friendly design</li>
-            </ul>
+            <a class="project-repo" href="https://github.com/thixxa/Jenkins-Docker-Pipeline-For-MERN-Application.git" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub
+            </a>
           </article>
         </div>
       </section>
@@ -177,7 +196,6 @@
       <section class="section" id="education" data-watermark="EDUCATION">
         <div class="section-heading reveal">
           <p class="eyebrow">Education</p>
-          <h2>A simple academic timeline.</h2>
         </div>
 
         <div class="timeline reveal">
@@ -187,14 +205,19 @@
             <p>Computer engineering undergraduate focused on cloud, DevOps, and systems engineering.</p>
           </article>
           <article>
-            <span class="timeline-year">2025</span>
-            <h3>Portfolio and lab projects</h3>
-            <p>Built hands-on practice in Linux, scripting, automation, and cloud fundamentals.</p>
+            <span class="timeline-year">2024</span>
+            <h3>Computer Engineering Student</h3>
+            <p>Selected for Computer Enginnering Department.</p>
           </article>
           <article>
-            <span class="timeline-year">Now</span>
-            <h3>Career preparation</h3>
-            <p>Preparing applications for DevOps, cloud support, site reliability, and platform-focused roles.</p>
+            <span class="timeline-year">2023</span>
+            <h3>Engineering Student</h3>
+            <p>Selected for Faculty Of Engineering, University Of Jaffna.</p>
+          </article>
+          <article>
+            <span class="timeline-year">2022</span>
+            <h3>G.C.E.  A/L</h3>
+            <p>Passed A/L with 1 A's & 2 B's in science stream.</p>
           </article>
         </div>
       </section>

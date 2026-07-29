@@ -252,7 +252,7 @@ a {
   font-family: 'IBM Plex Mono', monospace;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  font-size: 0.79rem;
+  font-size: 1rem;
 }
 
 .hero h1,
@@ -618,10 +618,14 @@ a {
   margin-top: 16px;
 }
 
-.skills-grid,
-.project-grid {
+.skills-grid{
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -637,6 +641,17 @@ a {
 .timeline article,
 .contact-card {
   background: linear-gradient(180deg, rgba(11, 20, 34, 0.92), rgba(7, 13, 24, 0.94));
+}
+
+.skill-card {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px) scale(1.035);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(120, 228, 194, 0.18);
+  border-color: rgba(120, 228, 194, 0.25);
 }
 
 .skill-card h3,
@@ -668,6 +683,39 @@ a {
   padding: 6px 10px;
   border-radius: 999px;
 }
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-repo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 0.85rem;
+  font-family: 'IBM Plex Mono', monospace;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 180ms ease, gap 180ms ease;
+}
+
+.project-repo svg {
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.project-repo:hover {
+  color: var(--accent);
+}
+
+.project-repo:hover svg {
+  transform: scale(1.15);
+}
+
 
 .cert-card {
   position: relative;
@@ -1145,4 +1193,42 @@ a {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* About section body text */
+.about-body {
+  font-size: 1.125rem;
+  line-height: 1.85;
+  color: var(--muted);
+  text-align: justify;
+  text-justify: inter-word;
+  margin: 0;
+  max-width: 72ch;
+}
+
+/* Skill card list */
+.skill-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.skill-list li {
+  font-size: 0.95rem;
+  color: var(--muted);
+  padding-left: 1.1em;
+  position: relative;
+  line-height: 1.5;
+}
+
+.skill-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 0.75em;
+  top: 0.18em;
 }
