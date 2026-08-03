@@ -15,3 +15,16 @@ siteNav?.querySelectorAll('a').forEach((link) => {
     menuButton.setAttribute('aria-expanded', 'false');
   });
 });
+
+// Availability banner dismiss
+const banner = document.getElementById('availabilityBanner');
+const bannerClose = document.getElementById('bannerClose');
+
+if (sessionStorage.getItem('bannerDismissed')) {
+  banner?.classList.add('hidden');
+}
+
+bannerClose?.addEventListener('click', () => {
+  banner.classList.add('hidden');
+  sessionStorage.setItem('bannerDismissed', '1');
+});

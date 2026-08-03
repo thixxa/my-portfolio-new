@@ -94,7 +94,116 @@ a {
   position: relative;
   z-index: 1;
 }
+/* ── Availability Banner ─────────────────────────────── */
+.availability-banner {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: linear-gradient(90deg, rgba(10, 20, 38, 0.97) 0%, rgba(8, 17, 31, 0.97) 100%);
+  border-bottom: 1px solid rgba(120, 228, 194, 0.2);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+  transition: max-height 380ms ease, opacity 380ms ease, padding 380ms ease;
+  max-height: 52px;
+}
 
+.availability-banner.hidden {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.availability-banner-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 20px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Pulsing green availability dot */
+.avail-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.6);
+  animation: avail-pulse 2s ease-out infinite;
+}
+
+@keyframes avail-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+  70%  { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+}
+
+/* Scrolling marquee */
+.avail-marquee {
+  flex: 1;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+
+.avail-marquee-track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marquee-scroll 22s linear infinite;
+  font-size: 0.84rem;
+  color: rgba(232, 238, 248, 0.78);
+  letter-spacing: 0.02em;
+}
+
+@keyframes marquee-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.avail-marquee:hover .avail-marquee-track {
+  animation-play-state: paused;
+}
+
+/* "Hire Me" pill */
+.avail-cta {
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #08111f;
+  background: linear-gradient(135deg, #78e4c2, #7cc4ff);
+  padding: 5px 14px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: opacity 180ms ease, transform 180ms ease;
+  white-space: nowrap;
+}
+
+.avail-cta:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+/* Dismiss button */
+.avail-close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: rgba(168, 183, 203, 0.55);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  line-height: 1;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.avail-close:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* ── Topbar ─────────────────────────────── */
 .topbar {
   position: sticky;
   top: 0;
@@ -172,6 +281,42 @@ a {
   background: rgba(255, 255, 255, 0.06);
   color: var(--text);
   transform: translateY(-1px);
+}
+
+/* My CV download button in nav */
+.nav-cv-btn {
+  position: relative;
+  color: var(--accent) !important;
+  border: 1px solid rgba(120, 228, 194, 0.35) !important;
+  background: rgba(120, 228, 194, 0.08) !important;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease,
+    box-shadow 200ms ease, transform 200ms ease !important;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-cv-btn::before {
+  content: '↓';
+  font-size: 0.85em;
+  font-weight: 700;
+  display: inline-block;
+  transition: transform 200ms ease;
+}
+
+.nav-cv-btn:hover,
+.nav-cv-btn:focus-visible {
+  background: rgba(120, 228, 194, 0.18) !important;
+  border-color: rgba(120, 228, 194, 0.75) !important;
+  color: #b0f5e0 !important;
+  box-shadow: 0 0 18px rgba(120, 228, 194, 0.22);
+  transform: translateY(-2px) !important;
+}
+
+.nav-cv-btn:hover::before {
+  transform: translateY(2px);
 }
 
 .menu-button {
@@ -844,6 +989,16 @@ a {
   margin-top: 8px;
 }
 
+/* Semantic wrapper — makes the card fill full grid cell height */
+.contact-article {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-article .contact-item {
+  flex: 1;
+}
+
 .contact-item {
   display: flex;
   flex-direction: column;
@@ -1250,6 +1405,11 @@ a {
     grid-template-columns: 1fr;
   }
 
+  /* Contact grid → 2 columns on mobile */
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .hero h1 {
     font-size: clamp(2.3rem, 12vw, 4.8rem);
     max-width: 10ch;
@@ -1322,4 +1482,11 @@ a {
   color: var(--accent);
   font-size: 0.75em;
   top: 0.18em;
+}
+
+/* Extra small screens — single column contact grid */
+@media (max-width: 400px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }

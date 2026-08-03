@@ -28,6 +28,20 @@
 
     </div>
 
+    <div class="availability-banner" id="availabilityBanner" role="banner" aria-label="Availability status">
+      <div class="availability-banner-inner">
+        <span class="avail-dot" aria-hidden="true"></span>
+        <div class="avail-marquee">
+          <div class="avail-marquee-track">
+            <span>🚀 Open to Internships &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; Cloud Engineering &nbsp;·&nbsp; SRE &nbsp;·&nbsp; Available from 2025 November &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+            <span>🚀 Open to Internships &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; Cloud Engineering &nbsp;·&nbsp; SRE &nbsp;·&nbsp; Available from 2026 November &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+          </div>
+        </div>
+        <a href="#contact" class="avail-cta">Hire Me →</a>
+        <button class="avail-close" id="bannerClose" aria-label="Close banner" title="Dismiss">✕</button>
+      </div>
+    </div>
+
     <header class="topbar">
       <a class="brand" href="#home">
         <span class="brand-mark">TP</span>
@@ -49,6 +63,7 @@
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
+        <a href="DevOps_Engineer_Internship_Thisanda_Resume.pdf" download="DevOps_Engineer_Internship_Thisanda_Resume.pdf" class="nav-cv-btn" id="downloadCV" target="_blank">My CV</a>
       </nav>
     </header>
 
@@ -120,7 +135,6 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
             <ul class="skill-list">
               <li>Git</li>
               <li>GitHub</li>
-              <li>GitLab</li>
             </ul>
           </article>
           <article class="skill-card reveal">
@@ -129,12 +143,30 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
               <li>Java</li>
               <li>Python</li>
               <li>Bash</li>
+              <li>SQL</li>
             </ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Server Administration</h3>
+            <h3>Operating Systems</h3>
             <ul class="skill-list">
-              <li>Linux</li>
+              <li>Linux (Ubuntu)</li>
+              <li>Windows</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Web Development</h3>
+            <ul class="skill-list">
+              <li>React.js</li>
+              <li>Node.js</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="skill-list">
+              <li>MongoDB</li>
+              <li>MYSQL</li>
             </ul>
           </article>
         </div>
@@ -146,6 +178,29 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
         </div>
 
         <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>AWS</span>
+              <span>Terraform</span>
+              <span>Kubernetes</span>
+              <span>Docker</span>
+            </div>
+            <h3>Super Mario Deployment on AWS EKS using Terraform</h3>
+            <p>
+              Infrastructure as Code & Kubernetes Container Orchestration
+            </p>
+            <ul>
+              <li>Provisioned an Amazon EKS cluster using Terraform with managed node groups, IAM roles, and VPC networking.</li>
+              <li>Deployed a Dockerized Super Mario application on Kubernetes using Deployments and Services.</li>
+              <li>Configured the AWS Load Balancer Controller with Helm to expose the application through a public Network Load Balancer.</li>
+              <li>Implemented Kubernetes health probes and rolling updates to improve application reliability and availability.</li>
+              <li>Diagnosed and resolved real-world Kubernetes issues including Pod scheduling, networking, IAM, andapplication deployment failures.</li>
+            </ul>
+            <a class="project-repo" href="https://github.com/thixxa/Deploying-Super-Mario-on-AWS-EKS-using-Terraform" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+          </article>
           <article class="project-card reveal">
             <div class="project-meta">
               <span>AWS</span>
@@ -190,6 +245,33 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
             <a class="project-repo" href="https://github.com/thixxa/Jenkins-Docker-Pipeline-For-MERN-Application.git" target="_blank" rel="noopener">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
               View on GitHub
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>MERN Stack</span>
+              <span>MONGODB</span>
+              <span>SUPABASE</span>
+            </div>
+            <h3>i Computers - MERN E-Commerce Platform</h3>
+            <p>
+              Full-Stack E-Commerce Platform with Authentication & Admin Dashboard
+            </p>
+            <ul>
+              <li>Built a full-stack MERN e-commerce platform with responsive customer and admin interfaces.</li>
+              <li>Implemented JWT authentication, Google OAuth, OTP verification, and role-based access control.</li>
+              <li>Developed product, cart, order, and inventory management with real-time MongoDB updates.</li>
+              <li>Integrated Supabase Storage for product image uploads and management.</li>
+              <li>Deployed the frontend on Vercel and backend on Render with a production-ready architecture.</li>
+            </ul>
+            <a class="project-repo" href="https://github.com/thixxa/i-computers-frontend.git" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub - Frontend
+            </a>
+            <a class="project-repo" href="https://github.com/thixxa/i-computers-backend.git" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub - Backend
             </a>
           </article>
         </div>
@@ -326,6 +408,15 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
               </li>
             </ul>
           </article>
+          <article class="cert-card reveal">
+            <span class="cert-badge">MERN STACK</span>
+            <ul class="cert-list">
+              <li class="cert-row">
+                <span class="cert-name">Full-Stack Web Development (MERN) - SKYREK</span>
+                <a class="cert-link" href="https://certificate.skyrek.com/certifcates/completion/GDxXYf6rS6nz" target="_blank" rel="noreferrer">Credentials ↗</a>
+              </li>
+            </ul>
+          </article>
         </div>
       </section>
 
@@ -336,50 +427,56 @@ I'm a final-year Computer Engineering undergraduate passionate about DevOps, Clo
         </div>
         <div class="contact-grid reveal">
 
-          <!-- Phone -->
-          <a class="contact-item" href="tel:+94715170767">
-            <div class="contact-icon-wrap">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-            </div>
-            <span class="contact-label">Phone</span>
-            <span class="contact-value">+94 71 517 0767</span>
-          </a>
+          <article class="contact-article">
+            <a class="contact-item" href="https://www.linkedin.com/in/thisanda-prasanjana-a9a76b318" target="_blank" rel="noreferrer">
+              <div class="contact-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+              </div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Thisanda Prasanjana</span>
+            </a>
+          </article>
+          
+          <article class="contact-article">
+            <a class="contact-item" href="tel:+94715170767">
+              <div class="contact-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+94 71 517 0767</span>
+            </a>
+          </article>
 
-          <!-- Email -->
-          <a class="contact-item" href="mailto:thisandaprasanjana2002@gmail.com">
-            <div class="contact-icon-wrap">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-            </div>
-            <span class="contact-label">Email</span>
-            <span class="contact-value">thisandaprasanjana2002@gmail.com</span>
-          </a>
+          <article class="contact-article">
+            <a class="contact-item" href="mailto:thisandaprasanjana2002@gmail.com">
+              <div class="contact-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">thisandaprasanjana2002@gmail.com</span>
+            </a>
+          </article>
 
-          <!-- GitHub -->
-          <a class="contact-item" href="https://github.com/thixxa" target="_blank" rel="noreferrer">
-            <div class="contact-icon-wrap">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-              </svg>
-            </div>
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">github.com/thixxa</span>
-          </a>
+          <article class="contact-article">
+            <a class="contact-item" href="https://github.com/thixxa" target="_blank" rel="noreferrer">
+              <div class="contact-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/thixxa</span>
+            </a>
+          </article>
 
-          <!-- LinkedIn -->
-          <a class="contact-item" href="https://www.linkedin.com/in/thisanda-prasanjana-a9a76b318" target="_blank" rel="noreferrer">
-            <div class="contact-icon-wrap">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-              </svg>
-            </div>
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">Thisanda Prasanjana</span>
-          </a>
+          
 
         </div>
       </section>
