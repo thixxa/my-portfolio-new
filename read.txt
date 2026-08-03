@@ -1,7 +1,0 @@
-Whenever you change your HTML, CSS, JS, or images:
-
-Save the files and run
-
-"firebase deploy"
-
-The website updates automatically.
